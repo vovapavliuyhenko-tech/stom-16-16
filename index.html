@@ -13,7 +13,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<link href="styles.css" rel="stylesheet"/>
+<link href="styles.css?v=price1" rel="stylesheet"/>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <link crossorigin="" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" rel="modulepreload"/>
 <link href="opal3d-shapes.js" rel="modulepreload"/>
@@ -69,9 +69,9 @@
 </div>
 <div class="hero__right">
 <a class="card card--hero-main reveal" href="#booking">
-<h2 class="card__title-lg">Первичный<br/>осмотр —<br/>бесплатно</h2>
+<h2 class="card__title-lg">Консультация<br/>стоматолога<br/>1 500 ₽</h2>
 <div class="obj3d obj3d--hero-tooth" data-shape="tooth"><img alt="" data-src="img/o_tooth.webp" decoding="async"/></div>
-<p class="card__note">На первой консультации обсудим варианты лечения и стоимость.</p>
+<p class="card__note">Приём терапевта, хирурга или ортопеда.</p>
 <span class="circle-btn circle-btn--lg"><i class="arr"></i></span>
 </a>
 <a class="card card--hero-blue reveal" href="#services">
@@ -79,8 +79,8 @@
 <span class="circle-btn"><i class="arr"></i></span>
 <div class="obj3d obj3d--bubble" data-shape="implant"><img alt="" data-src="img/o_implant.webp" decoding="async"/></div>
 <div class="card__bottom">
-<h3 class="card__title-md">Имплантация<br/>и коронки</h3>
-<p class="card__text">Хирург, имплантолог и протезист работают в одной клинике.</p>
+<h3 class="card__title-md">Имплант<br/>под ключ</h3>
+<p class="card__text">75 000 ₽</p>
 </div>
 </a>
 <a class="card card--hero-green reveal" href="#reviews">
@@ -99,7 +99,7 @@
 <span class="label reveal">Услуги</span>
 <h2 class="h2 reveal">Шесть направлений,<br/><span class="muted">одна клиника</span></h2>
 </div>
-<p class="lead reveal">Также проводим отбеливание, лечим дёсны и восстанавливаем форму зубов. Стоимость уточняйте у администратора.</p>
+<p class="lead reveal">Также проводим отбеливание, лечим дёсны и восстанавливаем форму зубов. <a href="#prices" style="color:#1565c0;text-decoration:underline">Все цены ↓</a></p>
 </div>
 <div class="services">
 <a href="#booking" class="service service--1 reveal">
@@ -110,7 +110,7 @@
 <h3 class="service__title">Имплантация</h3>
 <p class="service__text">Импланты и коронки на них —<br/>от установки до протезирования.</p>
 </div>
-<div class="price"><b>Узнать цену</b><span>имплантация</span></div>
+<div class="price"><b>75 000 ₽</b><span>под ключ</span></div>
 </a>
 <a href="#booking" class="service service--2 reveal">
 <span class="service__num">02</span>
@@ -120,7 +120,7 @@
 <h3 class="service__title">Удаление зубов</h3>
 <p class="service__text">Удаление зубов и лечение воспалительных процессов.</p>
 </div>
-<div class="price"><b>Узнать цену</b><span>удаление</span></div>
+<div class="price"><b>от 4 000 ₽</b><span>постоянный зуб</span></div>
 </a>
 <a href="#booking" class="service service--3 reveal">
 <span class="service__num">03</span>
@@ -130,7 +130,7 @@
 <h3 class="service__title">Коронки и мосты</h3>
 <p class="service__text">Коронки, мосты, съёмные и несъёмные протезы.</p>
 </div>
-<div class="price"><b>Узнать цену</b><span>коронка</span></div>
+<div class="price"><b>40 000 ₽</b><span>цирконий на импланте</span></div>
 </a>
 <a href="#booking" class="service service--4 reveal">
 <span class="service__num">04</span>
@@ -150,7 +150,7 @@
 <h3 class="service__title">Лечение зубов</h3>
 <p class="service__text">Лечение кариеса, пульпита и периодонтита.</p>
 </div>
-<div class="price"><b>Узнать цену</b><span>лечение</span></div>
+<div class="price"><b>6 500 ₽</b><span>средний кариес</span></div>
 </a>
 <a href="#booking" class="service service--6 reveal">
 <span class="service__num">06</span>
@@ -160,8 +160,33 @@
 <h3 class="service__title">Гигиена</h3>
 <p class="service__text">Комплексная чистка зубов<br/>и рекомендации по уходу.</p>
 </div>
-<div class="price"><b>Узнать цену</b><span>чистка</span></div>
+<div class="price"><b>5 000 ₽</b><span>чистка</span></div>
 </a>
+</div>
+<div id="prices"><h2 class="h2">Цены на услуги</h2><p>Цены указаны по данным Яндекс Карт. Перед записью уточните стоимость у <a href="tel:+79785236623">администратора</a>.</p>
+<details><summary>Консультации</summary><dl>
+<div><dt>Консультация стоматолога-ортопеда</dt><dd>1 500 ₽</dd></div>
+<div><dt>Консультация стоматолога-хирурга</dt><dd>1 500 ₽</dd></div>
+<div><dt>Консультация стоматолога-терапевта</dt><dd>1 500 ₽</dd></div>
+</dl></details>
+<details><summary>Лечение и гигиена</summary><dl>
+<div><dt>Профессиональная гигиена полости рта</dt><dd>5 000 ₽</dd></div>
+<div><dt>Лечение среднего кариеса</dt><dd>6 500 ₽</dd></div>
+<div><dt>Лечение осложнённого кариеса</dt><dd>6 500 ₽</dd></div>
+</dl></details>
+<details><summary>Удаление зубов</summary><dl>
+<div><dt>Простое удаление постоянного зуба</dt><dd>4 000 ₽</dd></div>
+<div><dt>Сложное удаление постоянного зуба</dt><dd>8 000 ₽</dd></div>
+<div><dt>Удаление дистопированного или ретинированного зуба мудрости</dt><dd>9 000 ₽</dd></div>
+</dl></details>
+<details><summary>Имплантация и протезирование</summary><dl>
+<div><dt>Установка импланта под ключ</dt><dd>75 000 ₽</dd></div>
+<div><dt>Изготовление несъёмной конструкции на имплантах</dt><dd>140 000 ₽</dd></div>
+<div><dt>Изготовление коронки из диоксида циркония на импланте</dt><dd>40 000 ₽</dd></div>
+<div><dt>Фиксация коронки</dt><dd>3 000 ₽</dd></div>
+<div><dt>Снятие оттиска из силиконовой массы</dt><dd>2 500 ₽</dd></div>
+<div><dt>Изготовление полного съёмного пластиночного протеза на одну челюсть</dt><dd>35 000 ₽</dd></div>
+</dl></details>
 </div>
 </section>
 
@@ -237,7 +262,7 @@
 <div class="gallery__facts">
 <div><b>5,0</b><span>100 отзывов на Яндекс Картах</span></div>
 <div><b>6/7</b><span>приём с пн по сб</span></div>
-<div><b>37</b><span>улица Очаковцев</span></div>
+<div class="clinic-address"><a href="https://yandex.ru/maps/org/prostor/52001728830/" target="_blank" rel="noopener">ул. Очаковцев, 37 ↗</a></div>
 </div>
 </div>
 </section>

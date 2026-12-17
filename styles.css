@@ -2089,3 +2089,19 @@ a, button, label, summary { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 360px) { .logo__text--c16 small { display: none; } }
 /* курсив с градиентом: запас по краям, чтобы наклон букв не обрезался */
 .theme-brand .footer__item b { padding: 0 .14em; margin: 0 -.14em; }
+
+.gallery__facts .clinic-address a {font-size:clamp(16px,1.35vw,22px);font-weight:500;line-height:1.35}
+.clinic-address a:hover,#prices a:hover{text-decoration:underline}
+#prices{margin-top:60px;scroll-margin-top:110px}
+#prices p{margin:16px 0 28px;color:#535d70;font-size:15px;line-height:1.55}
+#prices a,#prices dd{color:#1565c0}
+#prices details{border-bottom:1px solid #dfe6ef}
+#prices summary{cursor:pointer;list-style:none;padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:500;font-size:clamp(18px,2vw,26px)}
+#prices summary::-webkit-details-marker{display:none}
+#prices summary:after{content:'+';color:#1565c0;font-size:28px}
+#prices details[open] summary:after{content:'−'}
+#prices dl{margin:0 0 18px}
+#prices dl div{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid #eef2f8;line-height:1.45;font-size:clamp(14px,1.25vw,18px)}
+#prices dd{white-space:nowrap;margin:0;font-weight:600}
+.service .price b{white-space:nowrap}
+.service .price span{text-align:right;margin-left:6px;line-height:1.1}
