@@ -80,25 +80,48 @@
   }, { threshold: 0.5 }).observe(compare);
 
   /* ---------- До / после: вкладки ---------- */
-  // Кейсы — по отзывам «16+16» на Яндекс Картах. Фото до/после временные: замените на реальные работы клиники.
   const cases = [
-    {
-      title: 'Мост за 10 дней',
-      text: 'Наталья Анатольевна подготовила зубы к протезированию, а техники в сжатые сроки изготовили мост из трёх зубов.',
-      labels: ['Работа', 'Зубов', 'Срок'],
-      visits: 'Мост', term: '3', price: '10 дней',
-      quote: '«Поставили прекрасной работы мост из трёх зубов»', author: 'Елена В., отзыв на Яндекс Картах',
-      before: 'img/wh_before.webp', after: 'img/wh_after.webp', obj: 'img/o_pill.webp', shape: 'veneer'
-    },
-    {
-      title: '6 пломб и чистка',
-      text: 'Оксана Ивановна поставила 6 пломб с удалением нерва в одном зубе и провела профессиональную чистку зубного камня.',
-      labels: ['Пломб', 'Визитов', 'Врач'],
-      visits: '6', term: '4', price: 'Дудникова О. И.',
-      quote: '«Всё быстро, достаточно качественно и за приемлемые деньги»', author: 'Сергей А., отзыв на Яндекс Картах',
-      before: 'img/vn_before.webp', after: 'img/vn_after.webp', obj: 'img/o_tooth.webp', shape: 'tooth'
-    }
-  ];
+  {
+    "title": "Как нас найти",
+    "text": "От остановки «Водоканал» около 224 м. Отдельный вход слева, на первом этаже. Рядом есть парковка.",
+    "labels": [
+      "Улица",
+      "Дом",
+      "Этаж"
+    ],
+    "visits": "Очаковцев",
+    "term": "37",
+    "price": "1",
+    "quote": "«Клиника находится в центре города»",
+    "author": "Максимилиан Шумов, Яндекс Карты",
+    "before": "prostor/6.jpg",
+    "after": "prostor/5.jpg",
+    "obj": "img/o_pill.webp",
+    "shape": "veneer",
+    "left": "Вход",
+    "right": "Холл"
+  },
+  {
+    "title": "На приёме",
+    "text": "Врач осмотрит зубы, объяснит варианты лечения и ответит на вопросы.",
+    "labels": [
+      "Пн–пт",
+      "Сб",
+      "Вс"
+    ],
+    "visits": "10–19",
+    "term": "10–16",
+    "price": "Выходной",
+    "quote": "«После операции дал подробные рекомендации»",
+    "author": "Анна Гончарова, Яндекс Карты",
+    "before": "prostor/18.jpg",
+    "after": "prostor/7.jpg",
+    "obj": "img/o_tooth.webp",
+    "shape": "tooth",
+    "left": "Кабинет",
+    "right": "Приём"
+  }
+];
 
   const tabs = $('#caseTabs');
   const tabBg = $('.tabs__bg', tabs);
@@ -131,6 +154,8 @@
       if (window.opal3d) window.opal3d.setShape($('#caseObj'), c.shape);
       $('#imgBefore').src = c.before;
       $('#imgAfter').src = c.after;
+      $('.compare__tag-l').textContent = $('#imgBefore').alt = c.left;
+      $('.compare__tag-r').textContent = $('#imgAfter').alt = c.right;
       caseCard.classList.remove('is-switching');
       compare.classList.remove('is-switching');
       sweep();
@@ -342,9 +367,8 @@
     phone.closest('.field').classList.toggle('is-error', !okPhone);
     consent.closest('.consent').classList.toggle('is-error', !okConsent);
     if (!okName || !okPhone || !okConsent) return;
-    // Здесь можно отправить заявку на сервер / в Telegram.
-    form.classList.add('is-sent');
-    form.reset();
+    const body = ['Здравствуйте! Хочу записаться на приём.', name.value, phone.value, form.elements.topic.value].join('\n');
+    location.href = 'mailto:prostorstom@yandex.ru?subject=' + encodeURIComponent('Запись на приём') + '&body=' + encodeURIComponent(body);
   });
   $$('.field input', form).forEach(i => i.addEventListener('input', () => i.closest('.field').classList.remove('is-error')));
   form.elements.consent.addEventListener('change', e => e.target.closest('.consent').classList.remove('is-error'));
