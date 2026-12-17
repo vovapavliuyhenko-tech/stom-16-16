@@ -1991,7 +1991,6 @@ a, button, label, summary { -webkit-tap-highlight-color: transparent; }
     radial-gradient(120% 90% at 100% 100%, #bcd4f4 0%, rgba(188, 212, 244, 0) 55%),
     linear-gradient(160deg, #0b3f7e 0%, #0f56a6 45%, #2b78cc 100%);
 }
-.theme-brand .case,
 .theme-brand .cta {
   background:
     radial-gradient(70% 70% at 100% 100%, #bcd4f4 0%, rgba(188, 212, 244, 0) 60%),
@@ -2105,3 +2104,12 @@ a, button, label, summary { -webkit-tap-highlight-color: transparent; }
 #prices dd{white-space:nowrap;margin:0;font-weight:600}
 .service .price b{white-space:nowrap}
 .service .price span{text-align:right;margin-left:6px;line-height:1.1}
+
+#caseCard .case__text {max-width:76%}
+#caseCard .case__obj {filter:hue-rotate(35deg) saturate(.68)}
+#stPrice {text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){
+ #caseCard .case__text {max-width:100%}
+ #caseCard .stat {padding:10px 6px}
+ #caseTabs .tabs__btn {padding-inline:15px}
+}
