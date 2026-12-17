@@ -2,6 +2,20 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
+  const priceToggle = $('#priceToggle');
+  const prices = $('#prices');
+  function setPrices(open) {
+    prices.hidden = !open;
+    priceToggle.setAttribute('aria-expanded', String(open));
+    $('span', priceToggle).textContent = open ? 'Скрыть цены' : 'Узнать все цены';
+    if (open) $$('details', prices).forEach(group => group.open = true);
+    const target = open ? prices : priceToggle;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: open ? 'start' : 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+  }
+  priceToggle.addEventListener('click', () => setPrices(prices.hidden));
+  $('#priceClose').addEventListener('click', () => setPrices(false));
+
   // Шапка, мобильное меню и баннер cookie — в common.js (общий для всех страниц)
 
   /* ---------- Видео: грузим и играем, только когда оно рядом с экраном ---------- */

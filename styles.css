@@ -2113,3 +2113,10 @@ a, button, label, summary { -webkit-tap-highlight-color: transparent; }
  #caseCard .stat {padding:10px 6px}
  #caseTabs .tabs__btn {padding-inline:15px}
 }
+
+#priceToggle {margin-bottom: 12px}
+#priceToggle .arr {transform: rotate(135deg)}
+#priceToggle[aria-expanded=true] .arr {transform: rotate(-45deg)}
+#prices[hidden] {display:none}
+#prices:focus {outline:none}
+#priceClose {margin-top:24px}
